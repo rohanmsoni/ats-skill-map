@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>ATS Job Feed Check</h1>
+    <p id="status">Loading...</p>
+    <ul id="list"></ul>
+    <script>
+      fetch("/api/jobs")
+        .then((r) => r.json())
+        .then((data) => {
+          document.getElementById("status").textContent = `Fetched ${data.count} jobs`;
+          const ul = document.getElementById("list");
+          data.jobs.slice(0, 15).forEach((job) => {
+            const li = document.createElement("li");
+            li.textContent = `${job.company} (${job.ats}) - ${job.title} [${job.location}]`;
+            ul.appendChild(li);
+          });
+        })
+        .catch((err) => {
+          document.getElementById("status").textContent = `Error: ${err}`;
+        });
+    </script>
+  </body>
+</html>

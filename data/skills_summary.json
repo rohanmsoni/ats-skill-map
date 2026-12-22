@@ -1,0 +1,54 @@
+{
+  "total_jobs": 17,
+  "overall": {
+    "Go": 9,
+    "LLM": 4,
+    "REST API": 3,
+    "Kubernetes": 3,
+    "Python": 3,
+    "GCP": 2,
+    "JavaScript": 2,
+    "SQL": 1,
+    "AWS": 1,
+    "Azure": 1,
+    "Git": 1,
+    "PostgreSQL": 1
+  },
+  "by_city": {
+    "Bengaluru": {
+      "Go": 7,
+      "REST API": 3,
+      "Kubernetes": 3,
+      "LLM": 3,
+      "Python": 3,
+      "JavaScript": 2,
+      "SQL": 1,
+      "Git": 1,
+      "PostgreSQL": 1,
+      "GCP": 1
+    },
+    "Remote - India": {
+      "Go": 2,
+      "AWS": 1,
+      "Azure": 1,
+      "GCP": 1,
+      "LLM": 1
+    }
+  },
+  "by_role_type": {
+    "Full-time": {
+      "Go": 9,
+      "LLM": 4,
+      "REST API": 3,
+      "Kubernetes": 3,
+      "Python": 3,
+      "GCP": 2,
+      "JavaScript": 2,
+      "SQL": 1,
+      "AWS": 1,
+      "Azure": 1,
+      "Git": 1,
+      "PostgreSQL": 1
+    }
+  }
+}

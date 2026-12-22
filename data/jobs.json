@@ -5,6 +5,9 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002",
     "ats": "greenhouse"
   },
@@ -14,6 +17,7 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
     "role_type": "Full-time",
+    "skills": [],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
     "ats": "greenhouse"
   },
@@ -23,6 +27,11 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go",
+      "REST API",
+      "SQL"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
     "ats": "greenhouse"
   },
@@ -32,6 +41,7 @@
     "location": "Remote - India",
     "raw_location": "Remote, Canada; Remote, India; Remote, United States",
     "role_type": "Full-time",
+    "skills": [],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928325002",
     "ats": "greenhouse"
   },
@@ -41,6 +51,7 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
     "ats": "greenhouse"
   },
@@ -50,6 +61,7 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002",
     "ats": "greenhouse"
   },
@@ -59,6 +71,9 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Kubernetes"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8918853002",
     "ats": "greenhouse"
   },
@@ -68,6 +83,13 @@
     "location": "Remote - India",
     "raw_location": "Remote, Canada; Remote, India; Remote, United States",
     "role_type": "Full-time",
+    "skills": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Go",
+      "LLM"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8863314002",
     "ats": "greenhouse"
   },
@@ -77,6 +99,13 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go",
+      "JavaScript",
+      "LLM",
+      "Python",
+      "REST API"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
     "ats": "greenhouse"
   },
@@ -86,6 +115,9 @@
     "location": "Remote - India",
     "raw_location": "Remote, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002",
     "ats": "greenhouse"
   },
@@ -95,6 +127,10 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Git",
+      "Kubernetes"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
     "ats": "greenhouse"
   },
@@ -104,6 +140,9 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Kubernetes"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
     "ats": "greenhouse"
   },
@@ -113,6 +152,13 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go",
+      "JavaScript",
+      "LLM",
+      "Python",
+      "REST API"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
     "ats": "greenhouse"
   },
@@ -122,6 +168,10 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go",
+      "PostgreSQL"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
     "ats": "greenhouse"
   },
@@ -131,6 +181,9 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "Go"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
     "ats": "greenhouse"
   },
@@ -140,6 +193,7 @@
     "location": "Remote - India",
     "raw_location": "Remote, India",
     "role_type": "Full-time",
+    "skills": [],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8887401002",
     "ats": "greenhouse"
   },
@@ -149,6 +203,12 @@
     "location": "Bengaluru",
     "raw_location": "Bangalore, India",
     "role_type": "Full-time",
+    "skills": [
+      "GCP",
+      "Go",
+      "LLM",
+      "Python"
+    ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
     "ats": "greenhouse"
   }

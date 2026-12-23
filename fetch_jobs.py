@@ -12,6 +12,11 @@ CITY_MAP = {
     "NCR": ["delhi", "new delhi", "ncr", "gurgaon", "gurugram", "noida", "faridabad", "ghaziabad"],
     "Mumbai": ["mumbai", "navi mumbai", "thane", "bombay"],
     "Chennai": ["chennai", "madras"],
+    "Ahmedabad": ["ahmedabad", "amdavad"],
+    "Gandhinagar": ["gandhinagar", "gift city"],
+    "Surat": ["surat"],
+    "Vadodara": ["vadodara", "baroda"],
+    "Rajkot": ["rajkot"],
 }
 
 SKILLS_MAP = {
@@ -139,6 +144,48 @@ for ats, slug in SOURCES:
 
     elif ats == "ashby":
         url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true"
+        res = requests.get(url, timeout=15).json()
+        for j in res.get("jobs", []):
+            raw_location = j.get("location", "")
+            hub = normalize_india_location(raw_location)
+            if not hub:
+                continue
+
+            title = j.get("title", "")
+            description = j.get("descriptionPlain", "") or j.get("descriptionHtml", "")
+            jobs.append({
+                "title": title,
+                "company": slug,
+                "location": hub,
+                "raw_location": raw_location,
+                "role_type": tag_role_type(title),
+                "skills": extract_skills(title, description),
+                "url": j.get("jobUrl", ""),
+                "ats": ats,
+            })
+    elif ats == "smartrecruiters":
+        url = f"https://api.smartrecruiters.com/v1/companies/{slug}?includeCompensation=true"
+        res = requests.get(url, timeout=15).json()
+        for j in res.get("jobs", []):
+            raw_location = j.get("location", "")
+            hub = normalize_india_location(raw_location)
+            if not hub:
+                continue
+
+            title = j.get("title", "")
+            description = j.get("descriptionPlain", "") or j.get("descriptionHtml", "")
+            jobs.append({
+                "title": title,
+                "company": slug,
+                "location": hub,
+                "raw_location": raw_location,
+                "role_type": tag_role_type(title),
+                "skills": extract_skills(title, description),
+                "url": j.get("jobUrl", ""),
+                "ats": ats,
+            })
+    elif ats == "workable":
+        url = f"https://apply.workable.com/api/v1/widget/accounts/{slug}?includeCompensation=true"
         res = requests.get(url, timeout=15).json()
         for j in res.get("jobs", []):
             raw_location = j.get("location", "")

@@ -1,7 +1,7 @@
 {
   "total_jobs": 17,
   "overall": {
-    "Go": 9,
+    "Go": 8,
     "LLM": 4,
     "REST API": 3,
     "Kubernetes": 3,
@@ -16,7 +16,7 @@
   },
   "by_city": {
     "Bengaluru": {
-      "Go": 7,
+      "Go": 6,
       "REST API": 3,
       "Kubernetes": 3,
       "LLM": 3,
@@ -37,7 +37,7 @@
   },
   "by_role_type": {
     "Full-time": {
-      "Go": 9,
+      "Go": 8,
       "LLM": 4,
       "REST API": 3,
       "Kubernetes": 3,

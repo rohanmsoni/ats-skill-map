@@ -1,17 +1,5 @@
 [
   {
-    "title": "Candidate Experience Specialist, Team Lead (APJ)",
-    "company": "GitLab",
-    "location": "Bengaluru",
-    "raw_location": "Bangalore, India",
-    "role_type": "Full-time",
-    "skills": [
-      "Go"
-    ],
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002",
-    "ats": "greenhouse"
-  },
-  {
     "title": "Engineering Manager, SSCS: Supply Chain",
     "company": "GitLab",
     "location": "Bengaluru",
@@ -91,6 +79,16 @@
       "LLM"
     ],
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8863314002",
+    "ats": "greenhouse"
+  },
+  {
+    "title": "Senior People Operations Specialist",
+    "company": "GitLab",
+    "location": "Bengaluru",
+    "raw_location": "Bangalore, India",
+    "role_type": "Full-time",
+    "skills": [],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988380002",
     "ats": "greenhouse"
   },
   {
